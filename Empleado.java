@@ -18,7 +18,7 @@ public class Empleado {
         if (nombreCompleto == null || nombreCompleto.trim().length() == 0) {
             throw new IllegalArgumentException("El nombre no puede estar vacío.");
         }
-        if (sueldoMensual < 0 || Double.isNaN(sueldoMensual) || Double.isInfinite(sueldoMensual)) {
+        if (sueldoMensual <= 0 || Double.isNaN(sueldoMensual) || Double.isInfinite(sueldoMensual)) {
             throw new IllegalArgumentException("El sueldo debe ser mayor a cero.");
         }
         if (edad < 0) {
